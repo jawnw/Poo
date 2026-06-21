@@ -1,0 +1,4 @@
+Consultas do medico Carlos Silva de 01/01/2000 a 01/12/2026:
+  10/12/2025 09:00 | Paciente: Maria Souza
+  15/01/2026 10:30 | Paciente: Pedro Santos
+  05/08/2026 11:00 | Paciente: Maria Souza

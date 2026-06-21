@@ -1,0 +1,3 @@
+Consultas do medico Ana Lima de 01/01/2000 a 01/12/2026:
+  15/06/2026 09:00 | Paciente: Maria Souza
+  20/07/2026 14:30 | Paciente: Pedro Santos

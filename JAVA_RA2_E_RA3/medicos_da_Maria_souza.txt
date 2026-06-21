@@ -1,0 +1,3 @@
+Medicos do paciente Maria Souza:
+  - Medico: Carlos Silva | Codigo: 1001
+  - Medico: Ana Lima | Codigo: 1002

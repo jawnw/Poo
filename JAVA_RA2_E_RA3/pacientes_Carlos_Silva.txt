@@ -1,0 +1,3 @@
+Pacientes do medico Carlos Silva:
+  - Paciente: Maria Souza | CPF: 12345678901
+  - Paciente: Pedro Santos | CPF: 98765432100
